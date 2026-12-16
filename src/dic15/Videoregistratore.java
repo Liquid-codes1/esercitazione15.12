@@ -50,7 +50,7 @@ public class Videoregistratore
 		
 		do
 		{
-			if(anno < 2026)
+			if(anno < 2026 || anno > 2028)
 			{
 				System.out.println("");
 				System.out.println("Si prega di inserire un anno maggiore o pari a quello corrente!");
@@ -222,7 +222,7 @@ public class Videoregistratore
 		
 		do
 		{
-			if(durata <= 0)
+			if(durata <= 0 || durata > 240)
 			{
 				System.out.println("");
 				System.out.println("Si prega di inserire una durata di registrazione valida");
@@ -252,5 +252,9 @@ public class Videoregistratore
 		System.out.println("Data e ora prevista della registrazione: " + getGiorno() + "/" + getMese() + "/" + getAnno() + " dalle " + getOra() + ":" + getMinuti() + ";");
 		System.out.println("Durata prevista della registrazione: " + getDurata() + " minuti;");
 	}
+	
+	
+	
+	
 	
 }
